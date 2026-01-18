@@ -1,0 +1,87 @@
+body {
+    background-color: #f7f7f7;
+  }
+  
+  /* Sidebar styling */
+  .sidebar {
+    height: 100vh;
+    background-color: #2d323e;
+    color: #ecf0f1;
+  }
+  .sidebar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 0;
+  }
+  .sidebar a {
+    color: #ecf0f1;
+    padding: 15px 20px;
+    display: block;
+    text-decoration: none;
+    font-size: 1.1em;
+  }
+  .sidebar a:hover, .sidebar a.active {
+    background-color: #1a459c;
+    width: 260px;
+    margin-left: -30px;
+  }
+  .logo img{
+      width: 150px;
+      height: 60px;
+  }
+  
+  /* Header styling */
+  .header {
+    background-color: #fff;
+    color: #000000;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: -24px;
+  }
+  .header h4 {
+    margin: 0;
+  }
+  .user-info{
+      margin-left: 60%;
+  }
+  
+  /* Content Card Styling */
+  .card-header {
+    background-color: #304e8b;
+    color: #fff;
+    font-weight: bold;
+  }
+  .card-body-con{
+      display: flex;
+      gap: 50px;
+  }
+  .card-body h5 {
+    color: #2c3e50;
+  }
+  .btn-download {
+    color: #ffffff;
+    background-color: #2c3e50;
+    width: 100px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+   
+    
+  }
+  .btn-download:hover:hover {
+    background-color: #838c9c;
+  }
+  .submitted {
+    color: #d5170d;
+    font-weight: bold;
+  }
+  .bg-note {
+    background-color: #ecf0f1;
+    padding: 10px;
+    border-radius: 5px;
+    font-style: italic;
+    color: #7f8c8d;
+  }
+  

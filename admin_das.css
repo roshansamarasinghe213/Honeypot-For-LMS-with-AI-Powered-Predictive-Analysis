@@ -1,0 +1,81 @@
+/* Sidebar styling */
+.sidebar {
+    background-color: #263238;
+    color: white;
+    padding: 10px;
+}
+.sidebar-title {
+    text-align: center;
+    font-weight: bold;
+    padding-top: 10px;
+    color: #1a459c;
+}
+.sidebar-title img{
+    width: 150px;
+    height: 60px;
+}
+.sidebar .nav-link {
+    color: white;
+}
+.sidebar .nav-link:hover {
+    background-color: #1a459c;
+    color: white;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+.nav .nav-link.active {
+    background-color: #1a459c;
+}
+
+/* Main content styling */
+h2 {
+    color: #263238;
+}
+.table-striped {
+    border-radius: 5px;
+}
+.alert {
+    margin-top: 20px;
+    text-align: center;
+}
+.content-section {
+    display: none;
+}
+.content-section.active {
+    display: block;
+}
+
+/* Header Styling */
+header {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.search-bar .form-control {
+    width: 120px; /* Reduced width for compact look */
+    padding: 4px 8px; /* Smaller padding for tighter appearance */
+    border-radius: 20px 0 0 20px;
+    font-size: 0.85rem; /* Slightly smaller font size */
+}
+.search-bar .btn {
+    padding: 4px 10px; /* Reduced padding for compact button */
+    border-radius: 0 20px 20px 0;
+}
+.input-group{
+    width: 70%;
+}
+.admin-profile {
+    display: flex;
+    align-items: center;
+}
+.admin-name {
+    font-weight: bold;
+    color: #333;
+    margin-right: 10px; /* Add a small margin for separation */
+}
+.profile-picture {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}

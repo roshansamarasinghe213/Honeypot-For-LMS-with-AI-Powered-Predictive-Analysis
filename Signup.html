@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up Page</title>
+  <link rel="stylesheet" href="S_styles.css">
+
+  
+    <!-- Include jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Include your scripts that depend on jQuery after -->
+    <!-- <script src="path/to/slick.js"></script> -->
+  
+  
+</head>
+<body>
+  <div class="container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+      <div class="content">
+        <img src="IMG/loginIMG.png" alt="ESOFT Logo" class="logo">
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+      <div class="login-box">
+        <div class="graduate">
+            <img src="IMG/graduate.png" alt="">
+        </div>
+        <h2>Sign Up to your account</h2>
+        <form id="loginForm" action="register.php" method="POST">
+          <div class="input-group">
+            <input type="text" id="username" name="username" placeholder="Username" required>
+          </div>
+          <div class="input-group">
+            <input type="email" id="email" name="email" placeholder="email" required>
+          </div>
+          <div class="input-group">
+            <input type="password" id="password" name="password" placeholder="Password" required>
+          </div>
+          <div class="input-group">
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+          </div>
+          <button type="submit">Sign Up</button>
+        </form>
+        
+        
+        <p>Need Help? <a href="tel:+0117677855">011 767 7855</a></p>
+
+        <div class="switch_page">
+          <p>Login to Acount</p><i><a href="login.html">Loging</a></i>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="Signup.js"></script>
+  <!-- <script src="path/to/slick.js"></script> Ensure the correct path here -->
+
+</body>
+</html>

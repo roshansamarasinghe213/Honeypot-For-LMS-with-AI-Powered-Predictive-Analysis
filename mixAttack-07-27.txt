@@ -1,0 +1,166 @@
+07/26-20:20:47.378180  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:51108 -> 192.168.1.13:80
+07/26-20:22:04.770714  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56136 -> 192.168.1.13:80
+07/26-20:22:07.741379  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56148 -> 192.168.1.13:80
+07/26-20:22:10.223292  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56158 -> 192.168.1.13:80
+07/26-20:22:11.476912  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38678 -> 192.168.1.13:80
+07/26-20:22:12.145166  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38690 -> 192.168.1.13:80
+07/26-20:22:12.834815  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38702 -> 192.168.1.13:80
+07/26-20:22:13.434613  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38716 -> 192.168.1.13:80
+07/26-20:24:20.725186  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-20:25:47.605483  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41876 -> 192.168.1.13:80
+07/26-20:25:50.512076  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41888 -> 192.168.1.13:80
+07/26-20:25:51.287718  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55076 -> 192.168.1.13:80
+07/26-20:25:51.894322  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55082 -> 192.168.1.13:80
+07/26-20:25:53.399061  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55094 -> 192.168.1.13:80
+07/26-20:25:54.025074  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55104 -> 192.168.1.13:80
+07/26-20:25:54.680288  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55112 -> 192.168.1.13:80
+07/26-20:25:55.381178  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55116 -> 192.168.1.13:80
+07/26-20:25:55.934857  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55126 -> 192.168.1.13:80
+07/26-20:25:56.602133  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55142 -> 192.168.1.13:80
+07/26-20:25:57.303935  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55144 -> 192.168.1.13:80
+07/26-20:25:57.992664  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55148 -> 192.168.1.13:80
+07/26-21:09:29.524170  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffc1:3530
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffa9:9f2c
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffd8:a32a
+07/26-21:09:29.524287  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524402  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524409  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524659  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524696  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffc1:3530
+07/26-21:09:29.524697  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffa9:9f2c
+07/26-21:09:29.524697  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffd8:a32a
+07/27-14:58:09.591865  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:51690 -> 192.168.1.13:80
+07/27-15:00:30.192617  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41522 -> 192.168.1.13:80
+07/27-15:00:56.528651  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:35126 -> 192.168.1.13:80
+07/27-15:00:59.893950  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:35138 -> 192.168.1.13:80
+07/27-15:01:02.047229  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:35142 -> 192.168.1.13:80
+07/27-15:01:03.475452  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:35146 -> 192.168.1.13:80
+07/27-15:01:04.604163  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:35148 -> 192.168.1.13:80
+07/27-15:01:05.382235  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41468 -> 192.168.1.13:80
+07/27-15:01:06.078037  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41470 -> 192.168.1.13:80
+07/27-15:01:06.727086  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41484 -> 192.168.1.13:80
+07/27-15:01:07.468622  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41494 -> 192.168.1.13:80
+07/27-15:01:10.317359  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41500 -> 192.168.1.13:80
+07/27-15:01:11.742180  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41508 -> 192.168.1.13:80
+07/27-15:01:12.276435  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41512 -> 192.168.1.13:80
+07/27-15:01:12.822021  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41524 -> 192.168.1.13:80
+07/27-15:01:13.361458  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41534 -> 192.168.1.13:80
+07/27-15:01:13.803690  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41548 -> 192.168.1.13:80
+07/27-15:01:14.201443  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41554 -> 192.168.1.13:80
+07/27-15:01:14.698356  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:41562 -> 192.168.1.13:80
+07/27-15:01:16.992665  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:45240 -> 192.168.1.13:80
+07/27-15:01:17.511994  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:45256 -> 192.168.1.13:80
+07/27-15:01:18.016450  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:45260 -> 192.168.1.13:80
+07/27-15:01:21.302524  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:45270 -> 192.168.1.13:80
+07/27-15:01:22.436336  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:45274 -> 192.168.1.13:80
+07/27-15:01:25.373063  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59004 -> 192.168.1.13:80
+07/27-15:01:27.488043  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59020 -> 192.168.1.13:80
+07/27-15:01:28.368279  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59024 -> 192.168.1.13:80
+07/27-15:01:29.029252  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59034 -> 192.168.1.13:80
+07/27-15:01:29.831876  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59050 -> 192.168.1.13:80
+07/27-15:31:26.048792  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:26.049113  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:27.210916  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:27.436293  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:27.688330  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:27.938200  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:28.443971  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:28.444429  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:28.700457  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:28.700669  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:29.196133  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:29.637684  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:30.088419  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:30.574600  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:30.810023  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:31.056347  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:32.680065  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:33.371543  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:33.724278  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:33.724547  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:33.724914  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:34.554721  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:34.554985  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:34.555359  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:35.049596  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:36.183033  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:36.183122  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:36.183600  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:36.184468  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:36.451048  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:37.705582  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:39.103192  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:39.324607  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:39.996140  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:40.485973  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:40.968850  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:40.968851  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:41.431107  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:41.662343  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:41.680304  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:42.130366  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:42.824915  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:43.049657  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:43.283006  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:44.221305  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:44.488499  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:44.736328  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:45.242568  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:45.474284  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:45.492568  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:45.711003  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:45.937666  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:46.170480  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:46.391487  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:47.194334  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:47.438412  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:47.438623  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:47.439028  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:48.396391  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:48.396706  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:48.864435  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:49.108614  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:49.328111  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:49.814522  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:50.556255  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:51.057261  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:51.300036  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:51.792856  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:51.793207  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:52.028131  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:53.698231  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:53.960537  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:53.979431  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:55.303744  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:55.303980  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:55.550062  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:55.550394  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:57.544300  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:57.544408  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:57.544857  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:57.545869  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:31:58.911657  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:59.153007  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:59.421173  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:31:59.898848  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:31:59.899016  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:00.636498  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:32:00.917055  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:01.922223  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:02.506327  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:02.506712  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:32:02.507015  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:03.001299  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80
+07/27-15:32:03.259358  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:04.011217  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:04.476559  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:04.491722  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:04.733670  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:04.753852  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:05.232030  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:05.250525  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:05.481974  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:05.962887  [**] [1:524:8] BAD-TRAFFIC tcp port 0 traffic [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.1.12:0 -> 192.168.1.13:80
+07/27-15:32:05.963112  [**] [1:504:7] MISC source port 53 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:53 -> 192.168.1.13:80
+07/27-15:32:06.445035  [**] [1:503:7] MISC Source Port 20 to <1024 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.1.12:20 -> 192.168.1.13:80

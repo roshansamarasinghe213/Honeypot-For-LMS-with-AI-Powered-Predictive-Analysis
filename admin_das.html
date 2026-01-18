@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="admin_das.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Fixed Sidebar -->
+            <nav class="col-md-2 sidebar d-flex flex-column position-fixed" style="height: 100vh;">
+                <h3 class="sidebar-title"><img src="IMG/ESOFT-METROSOFT.jpg" alt=""></h3>
+                <ul class="nav flex-column mt-4" id="adminTabs">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="showTab('userManagement')">User Management</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="showTab('AssignmentMonitoring')">Assignment Monitoring</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="showTab('predictiveAnalysis')">Predictive Analysis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="showTab('systemMaintenance')">System Maintenance</a>
+                    </li>
+                </ul>
+                
+            </nav>
+
+            <!-- Main Content Area -->
+             
+            <main class="col-md-10 offset-md-2 p-4">
+
+                <!-- Header Section -->
+                <header class="d-flex justify-content-between align-items-center mb-4">
+                    <!-- Search Bar -->
+                    <div class="input-group search-bar">
+                        <input type="text" class="form-control" placeholder="Search..." aria-label="Search">
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </div>
+                    <!-- Admin Profile -->
+                    <div class="admin-profile d-flex align-items-center">
+                        <span class="admin-name me-3">Admin Name</span>
+                        <img src="IMG/aboutmy1.jpg" alt="Profile Picture" class="rounded-circle profile-picture">
+                    </div>
+                </header>
+                <!-- User Management Section -->
+                <section id="userManagement" style="display: block;">
+                    <h2>User Management</h2>
+                    <button class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#addUserModal">Create User</button>
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userTable">
+                            <!-- Data will be dynamically populated -->
+                        </tbody>
+                    </table>
+                </section>
+            
+                <!-- Honeypot Monitoring Section -->
+                <section id="AssignmentMonitoring" style="display: none;">
+                    <h2>Assignments Monitoring</h2>
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Assignment ID</th>
+                                <th>Assignment Name</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="assignmentsTable">
+                            <!-- Data will be dynamically populated -->
+                        </tbody>
+                    </table>
+                </section>
+            
+                <!-- Predictive Analysis Section -->
+                <section id="predictiveAnalysis" style="display: none;">
+                    <h2>Predictive Analysis</h2>
+                    <p>Still developing...</p>
+                </section>
+            
+                <!-- System Maintenance Section -->
+                <section id="systemMaintenance" style="display: none;">
+                    <h2>System Maintenance</h2>
+                    <p>Still developing...</p>
+                </section>
+            </main>
+            
+            
+                
+                <!-- Add User Modal -->
+            <div class="modal fade" id="addUserModal">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Add User</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <input type="text" id="name" class="form-control mb-2" placeholder="Name">
+                            <input type="email" id="email" class="form-control mb-2" placeholder="Email">
+                            <input type="text" id="role" class="form-control mb-2" placeholder="Role">
+                            <button class="btn btn-primary" onclick="addUser()">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Edit User Modal -->
+            <div class="modal fade" id="editUserModal">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Edit User</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <input type="hidden" id="edit_user_id">
+                            <input type="text" id="edit_username" class="form-control mb-2" placeholder="Username">
+                            <input type="email" id="edit_email" class="form-control mb-2" placeholder="Email">
+                            <input type="text" id="edit_role" class="form-control mb-2" placeholder="Role">
+                            <button class="btn btn-primary" onclick="saveUser()">Save Changes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+                
+
+  
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="admin_script.js"></script>
+</body>
+</html>

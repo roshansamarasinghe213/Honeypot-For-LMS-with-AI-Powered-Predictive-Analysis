@@ -1,0 +1,125 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html {
+    font-family: 'Arial', sans-serif;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  /* Left Panel */
+  .left-panel {
+    flex: 1;
+    background: url('graduation-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  
+  .left-panel .content {
+    text-align: center;
+  }
+  
+  .left-panel .logo {
+    max-width: 1150px;
+    max-height: 1200px;
+  }
+  
+  .left-panel h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+  }
+  
+  .left-panel p {
+    font-size: 18px;
+  }
+  
+  /* Right Panel */
+  .right-panel {
+    flex: 1;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-box {
+    background-color: transparent;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    
+  }
+  
+  .login-box h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+    color: #212121;
+  }
+  .login-box p{
+    margin-top: 20px;
+  }
+  .graduate img{
+    width: 160px;
+    height: 140px;
+    margin-bottom: 20px;
+  }
+  
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+  }
+  
+  .input-group input:focus {
+    border-color: #1a459c;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1a459c;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+ 
+  

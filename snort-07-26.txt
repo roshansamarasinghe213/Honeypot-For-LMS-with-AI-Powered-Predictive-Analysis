@@ -1,0 +1,33 @@
+07/26-20:20:47.378180  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:51108 -> 192.168.1.13:80
+07/26-20:22:04.770714  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56136 -> 192.168.1.13:80
+07/26-20:22:07.741379  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56148 -> 192.168.1.13:80
+07/26-20:22:10.223292  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:56158 -> 192.168.1.13:80
+07/26-20:22:11.476912  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38678 -> 192.168.1.13:80
+07/26-20:22:12.145166  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38690 -> 192.168.1.13:80
+07/26-20:22:12.834815  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38702 -> 192.168.1.13:80
+07/26-20:22:13.434613  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:38716 -> 192.168.1.13:80
+07/26-20:24:20.725186  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-20:25:47.605483  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41876 -> 192.168.1.13:80
+07/26-20:25:50.512076  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:41888 -> 192.168.1.13:80
+07/26-20:25:51.287718  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55076 -> 192.168.1.13:80
+07/26-20:25:51.894322  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55082 -> 192.168.1.13:80
+07/26-20:25:53.399061  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55094 -> 192.168.1.13:80
+07/26-20:25:54.025074  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55104 -> 192.168.1.13:80
+07/26-20:25:54.680288  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55112 -> 192.168.1.13:80
+07/26-20:25:55.381178  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55116 -> 192.168.1.13:80
+07/26-20:25:55.934857  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55126 -> 192.168.1.13:80
+07/26-20:25:56.602133  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55142 -> 192.168.1.13:80
+07/26-20:25:57.303935  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55144 -> 192.168.1.13:80
+07/26-20:25:57.992664  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55148 -> 192.168.1.13:80
+07/26-21:09:29.524170  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffc1:3530
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffa9:9f2c
+07/26-21:09:29.524247  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffd8:a32a
+07/26-21:09:29.524287  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524402  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524409  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524659  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+07/26-21:09:29.524696  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffc1:3530
+07/26-21:09:29.524697  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffa9:9f2c
+07/26-21:09:29.524697  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ffd8:a32a
+

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELMS - Dashboard</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+     <link rel="stylesheet" href="Index_style.css">
+</head>
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-2 sidebar d-flex flex-column">
+                <div class="nav_div">
+                    <img src="IMG/ESOFT-METROSOFT.jpg" alt="">
+                    <i type="button" class="fa fa-bars"></i>
+                </div>
+                
+                <ul class="nav flex-column mt-4">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-home"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-book"></i>My Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-tasks"></i>To Do</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-exclamation-circle"></i>Disclaimers</a>
+                    </li>
+                </ul>
+            </nav>
+
+            
+
+            <!-- Main Content Area -->
+            <main class="col-md-10">
+
+                <div class="div_navbar_right">
+                        <!-- Top Bar -->
+                    <div class="d-flex justify-content-between align-items-center top-bar">
+                        <!-- Learning View Dropdown -->
+                        <div class="dropdown learning-dropdown learning">
+                            <button class="btn btn-light dropdown-toggle learning" type="button" id="learningViewDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                              Learning View
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="learningViewDropdown">
+                                <li><a class="dropdown-item" href="#">Option 1</a></li>
+                                <li><a class="dropdown-item" href="#">Option 2</a></li>
+                            </ul>
+                        </div>
+                        
+
+                        <!-- User Profile Section -->
+                        <div class="dropdown profile-dropdown">
+                            <button class="btn btn-light dropdown-toggle Profile" type="button" id="userProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                Maneripitiya Koralalage Roshan Kavindu Samarasinghe
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userProfileDropdown">
+                                <li><a class="dropdown-item" href="#">Profile</a></li>
+                                <li><a class="dropdown-item" href="#">Settings</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                <!-- Banner -->
+                <div class="banner">
+                    <p>Please note that minimum durations for certificate courses are 600 hours (6 months) and diploma courses are 1200 hours (12 months).</p>
+                </div>
+
+                <!-- Quick Access Section -->
+                <div class="mt-3 px-4 quick-access">
+                  <h4>Quick Access to My Courses</h4>
+                  <div class="row mt-4">
+                      <div class="col-md-4">
+                          <div class="card dashboard-card p-3" onclick="showCourse('CIE')">
+                              <h5>Certificate in English</h5>
+                              <p>CIE</p>
+                              <small>COL/CIE/2223-IN1/6</small>
+                          </div>
+                      </div>
+                      <div class="col-md-4">
+                          <div class="card dashboard-card p-3" onclick="showCourse('CIT')">
+                              <h5>Certificate in Information Technology</h5>
+                              <p>CIT</p>
+                              <small>COL/CIT/2223-IN1/557</small>
+                          </div>
+                      </div>
+                      <div class="col-md-4">
+                          <div class="card dashboard-card p-3" onclick="showCourse('BIT')">
+                              <h5>Bachelor of Information Technology (BIT Hons Degree - 4 Year)</h5>
+                              <p>ESOFT-BIT-HONS</p>
+                              <small>COL/ESOFT-BIT/2122-FEB/3</small>
+                          </div>
+                      </div>
+                  </div>
+                </div>
+
+                <!-- Progress Bar Section -->
+                <div class="px-4 mt-3">
+                  <h5>Course Progress</h5>
+                  <div class="progress" style="height: 30px;">
+                      <div id="progress-bar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                          <span id="progress-percentage" class="progress-text">0%</span>
+                      </div>
+                  </div>
+                </div>
+
+                <!-- Course Content Display -->
+                <div id="courseContent" class="mt-4" style="display:none;">
+                  <!-- Dynamic course content will be displayed here -->
+                </div>
+
+                
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>September 16, 2024 | 9:56 AM</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript for Progress Bar Update -->
+    <script>
+        function showCourse(courseCode) {
+    let content = "";
+    let progressPercentage = 0;
+
+    if (courseCode === "CIE") {
+        content = `
+            <h4>Certificate in English(CIE)</h4>
+            <ul class="nav nav-tabs" id="semesterTabs" role="tablist">
+                <li class="nav-item"><a class="nav-link active" id="semester1-tab" data-bs-toggle="tab" href="#semester1" role="tab">Semester 1</a></li>
+                <li class="nav-item"><a class="nav-link" id="semester2-tab" data-bs-toggle="tab" href="#semester2" role="tab">Semester 2</a></li>
+                
+            </ul>
+            <div class="tab-content mt-4" id="semesterTabContent">
+                <div class="tab-pane fade show active" id="semester1" role="tabpanel">
+                    <a href="Assinment_Esub.html"><h5>UNIT-01 - Hello Friends</h5></a>
+                    <div class="progress" style="height: 20px;">
+                        <div class="progress-bar" role="progressbar" style="width: 50%;">50%</div>
+                    </div>
+                    <table class="table mt-2">
+                        <thead>
+                            <tr>
+                                <th>Assignment</th>
+                                <th>Deadline</th>
+                                <th>Submitted Time</th>
+                                <th>Status</th>
+                                <th>Marking Status</th>
+                                <th>Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Project Proposal</td>
+                                <td>-</td>
+                                <td>-</td>
+                                <td>Pending</td>
+                                <td>-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="tab-pane fade" id="semester2" role="tabpanel">
+                    <p>There is nothing to show for Semester 2.</p>
+                </div>
+
+                <div class="tab-pane fade" id="semester3" role="tabpanel">
+                    <p>There is nothing to show for Semester 3.</p>
+                </div>
+
+                <div class="tab-pane fade" id="semester4" role="tabpanel">
+                    <p>There is nothing to show for Semester 4.</p>
+                </div>
+            </div>
+        `;
+        progressPercentage = 50; 
+    } else if (courseCode === "CIT") {
+        content = "<p>There is nothing to show for Certificate in Information Technology.</p>";
+        progressPercentage = 70; 
+    } else if (courseCode === "BIT") {
+        content = `
+            <h4>Bachelor of Information Technology (BIT Hons Degree - 4 Year)</h4>
+            <ul class="nav nav-tabs" id="semesterTabs" role="tablist">
+                <li class="nav-item"><a class="nav-link active" id="semester1-tab" data-bs-toggle="tab" href="#semester1" role="tab">Semester 1</a></li>
+                <li class="nav-item"><a class="nav-link" id="semester2-tab" data-bs-toggle="tab" href="#semester2" role="tab">Semester 2</a></li>
+                <li class="nav-item"><a class="nav-link" id="semester3-tab" data-bs-toggle="tab" href="#semester3" role="tab">Semester 3</a></li>
+                <li class="nav-item"><a class="nav-link" id="semester4-tab" data-bs-toggle="tab" href="#semester4" role="tab">Semester 4</a></li>
+            </ul>
+            <div class="tab-content mt-4" id="semesterTabContent">
+                <div class="tab-pane fade show active" id="semester1" role="tabpanel">
+                    <a href="Assinment_sub.html"><h5>CCU3401 - Individual Project 1</h5></a>
+                    <div class="progress" style="height: 20px;">
+                        <div class="progress-bar" role="progressbar" style="width: 50%;">50%</div>
+                    </div>
+                    <table class="table mt-2">
+                        <thead>
+                            <tr>
+                                <th>Assignment</th>
+                                <th>Deadline</th>
+                                <th>Submitted Time</th>
+                                <th>Status</th>
+                                <th>Marking Status</th>
+                                <th>Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Project Proposal</td>
+                                <td>23/08/2024</td>
+                                <td>On Time</td>
+                                <td>Pending</td>
+                                <td>-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="tab-pane fade" id="semester2" role="tabpanel">
+                    <p>There is nothing to show for Semester 2.</p>
+                </div>
+
+                <div class="tab-pane fade" id="semester3" role="tabpanel">
+                    <p>There is nothing to show for Semester 3.</p>
+                </div>
+
+                <div class="tab-pane fade" id="semester4" role="tabpanel">
+                    <p>There is nothing to show for Semester 4.</p>
+                </div>
+            </div>
+        `;
+        progressPercentage = 30; // Example progress for BIT
+    }
+
+    // Update the course content and progress
+    const contentDiv = document.getElementById('courseContent');
+    contentDiv.innerHTML = content;
+    contentDiv.style.display = 'block';
+
+    // Call updateProgress with the relevant percentage
+    updateProgress(progressPercentage);
+}
+
+// Progress bar update function
+function updateProgress(percentage) {
+    const progressBar = document.getElementById("progress-bar");
+    const progressText = document.getElementById("progress-percentage");
+    progressBar.style.width = percentage + "%";
+    progressBar.setAttribute("aria-valuenow", percentage);
+    progressText.textContent = percentage + "%";
+}
+
+
+    </script>
+</body>
+</html>

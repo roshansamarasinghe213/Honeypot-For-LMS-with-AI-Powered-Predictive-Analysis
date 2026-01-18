@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment Page</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Assinment_Esub.css">
+</head>
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <nav class="col-md-2 d-none d-md-block sidebar p-4">
+      <div class="logo"><img src="IMG/ESOFT-METROSOFT.jpg" alt=""></div>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a class="nav-link active" href="#"><i class="fas fa-home"></i> Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fas fa-book"></i> My Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fas fa-tasks"></i> To Do</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fas fa-exclamation-circle"></i> Disclaimers</a>
+        </li>
+      </ul>
+    </nav>
+
+    
+
+    <!-- Main Content -->
+    <main class="col-md-10 ml-sm-auto col-lg-10 px-4">
+      <div class="header mb-4">
+
+        <div class="user-info">
+          Maneripitiyage Karalalage Roshan Kavindu Samarasinghe
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        
+        <div class="card-header"><h4>Assessment</h4></div>
+        <div class="card-body">
+            <h5>UNIT-01 - Hello Friends</h5>
+          <p><strong>Issued Time:</strong> 12/12/2023 10:58</p>
+          <p><strong>Marks Release Time:</strong> 07/01/2024 23:59</p>
+          <p class="bg-note">The student must follow the instructions given in the assignment brief.</p>
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#" class="text-primary">UNIT-01 - Hello Friends Assignment 01 B003</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+            <h5>Assessment Submission</h5>
+            <div class="card-body-con">
+                <p class="submitted">Not Submitted</p>
+                
+                <!-- File Upload Form -->
+                <form action="upload.php" method="post" enctype="multipart/form-data">
+                    <input type="file" name="fileToUpload" required>
+                    <input type="hidden" name="student_id" value="4"> 
+                    <input type="hidden" name="assignment_id" value="1"> 
+                    <button type="submit" class="btn-download">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

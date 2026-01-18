@@ -1,0 +1,152 @@
+
+/* nav bar styling */
+.nav_div{
+    background-color:#383c48;
+    width: 260px;
+    height: 70px;
+    margin-left: -20px;
+    margin-top: -10px;
+    display: flex;
+}
+
+.nav_div img{
+    height: 55px;
+    width: 130px;
+    margin-left: 20px;
+    margin-top: 10px;
+    
+
+}
+.nav_div i{
+    margin-left: 75px;
+    margin-top: 25px;
+    font-size: 22px;
+}
+.nav-item i{
+    margin-right: 10px;
+}
+
+
+/* Sidebar Styling */
+.sidebar {
+    background-color: #263238;
+    min-height: 100vh;
+    padding: 10px;
+    color: white;
+}
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+.sidebar a:hover {
+    background-color: #1a459c;
+    color: #fff;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+
+/* Header and Banner Styling */
+.banner {
+    background-color: #33518e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Dashboard Content */
+.dashboard-card {
+    border: 1px solid #ddd;
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 15px;
+    color: #000;
+    text-align: left;
+}
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Top Bar */
+.top-bar {
+    padding: 10px;
+    height: 70px;
+}
+
+/* Quick Access Section */
+.quick-access {
+    background-color: #33518e;
+    padding: 15px;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Progress Bar Styling */
+.progress-bar {
+    background-color: #007bff;
+}
+.progress {
+    background-color: #cccccc;
+}
+.progress-text {
+    color: white;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background-color: #1f1f1f;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Profile Dropdown */
+.profile-dropdown:hover .dropdown-menu {
+    display: block;
+    
+}
+.Profile{
+    width: 500px;
+    height: 70px;
+    font-weight: 500;
+    margin-left: 10px;
+    
+    
+    
+}
+
+/* Learning View Dropdown */
+.learning{
+    margin-left: 37%;
+    color: #045a08;
+    font-size: 20px;
+    width: 200px;
+    height: 70px;
+    font-weight: 500;
+    
+}
+
+.learning-dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+
+
+
+
+.module-list {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+table {
+    background-color: white;
+}
+
+

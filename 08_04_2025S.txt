@@ -1,0 +1,50 @@
+08/04-17:26:40.401599  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::16
+08/04-17:26:40.590968  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+08/04-17:26:40.618017  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::1:ff7c:c397
+08/04-17:26:40.819966  [**] [1:2022973:1] ET POLICY Possible Kali Linux hostname in DHCP Request Packet [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+08/04-17:26:40.819966  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 0.0.0.0:68 -> 255.255.255.255:67
+08/04-17:26:41.070155  [**] [1:527:8] BAD-TRAFFIC same SRC/DST [**] [Classification: Potentially Bad Traffic] [Priority: 2] {IPV6-ICMP} :: -> ff02::16
+08/04-17:30:09.174744  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:39432 -> 192.168.1.13:80
+08/04-17:30:11.969778  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:39436 -> 192.168.1.13:80
+08/04-17:30:16.168632  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55938 -> 192.168.1.13:80
+08/04-17:30:18.305002  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55948 -> 192.168.1.13:80
+08/04-17:30:21.566285  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55964 -> 192.168.1.13:80
+08/04-17:30:22.398789  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55972 -> 192.168.1.13:80
+08/04-17:30:22.781576  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:55978 -> 192.168.1.13:80
+08/04-17:30:23.786888  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:44178 -> 192.168.1.13:80
+08/04-17:30:24.611308  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:44184 -> 192.168.1.13:80
+08/04-17:30:25.222084  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:44188 -> 192.168.1.13:80
+08/04-17:30:26.223189  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:44200 -> 192.168.1.13:80
+08/04-17:30:42.653171  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:52666 -> 192.168.1.13:80
+08/04-17:30:43.532972  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:36786 -> 192.168.1.13:80
+08/04-17:30:44.293807  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:36800 -> 192.168.1.13:80
+08/04-17:30:44.848715  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:36806 -> 192.168.1.13:80
+08/04-17:30:48.486768  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:36816 -> 192.168.1.13:80
+08/04-17:30:51.866523  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:36828 -> 192.168.1.13:80
+08/04-17:30:52.519000  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:36838 -> 192.168.1.13:80
+08/04-17:30:53.036797  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46442 -> 192.168.1.13:80
+08/04-17:30:53.647073  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46454 -> 192.168.1.13:80
+08/04-17:30:54.197286  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46458 -> 192.168.1.13:80
+08/04-17:30:54.910228  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46468 -> 192.168.1.13:80
+08/04-17:30:55.518882  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46482 -> 192.168.1.13:80
+08/04-17:30:56.019734  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46494 -> 192.168.1.13:80
+08/04-17:30:56.579374  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46500 -> 192.168.1.13:80
+08/04-17:30:57.169838  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46502 -> 192.168.1.13:80
+08/04-17:30:57.753086  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46504 -> 192.168.1.13:80
+08/04-17:30:58.368609  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46506 -> 192.168.1.13:80
+08/04-17:30:59.029892  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46512 -> 192.168.1.13:80
+08/04-17:30:59.586099  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46520 -> 192.168.1.13:80
+08/04-17:31:00.221699  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46524 -> 192.168.1.13:80
+08/04-17:31:01.014572  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46536 -> 192.168.1.13:80
+08/04-17:31:01.985465  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46550 -> 192.168.1.13:80
+08/04-17:31:02.639557  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:46564 -> 192.168.1.13:80
+08/04-17:31:03.785490  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59066 -> 192.168.1.13:80
+08/04-17:31:07.318231  [**] [1:9999999:1] Custom SQL Injection Attempt Detected [**] [Priority: 0] {TCP} 192.168.1.12:59078 -> 192.168.1.13:80
+08/04-17:31:09.380668  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59082 -> 192.168.1.13:80
+08/04-17:31:10.258087  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59096 -> 192.168.1.13:80
+08/04-17:31:10.995217  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59106 -> 192.168.1.13:80
+08/04-17:31:11.603136  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59120 -> 192.168.1.13:80
+08/04-17:31:12.197426  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:59128 -> 192.168.1.13:80
+08/04-17:31:12.804070  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:46926 -> 192.168.1.13:80
+08/04-17:31:13.468055  [**] [1:1000009:1] Content tampering attempt [**] [Priority: 0] {TCP} 192.168.1.12:46938 -> 192.168.1.13:80
+
